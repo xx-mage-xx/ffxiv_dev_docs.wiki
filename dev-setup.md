@@ -10,3 +10,6 @@ vs2022 supported
 
 #dev resources 
 * https://xiv.dev/data-files/zipatch
+
+## other shit
+* https://github.com/karashiiro/xiv-resources
