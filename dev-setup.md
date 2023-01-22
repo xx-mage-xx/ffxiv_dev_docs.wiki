@@ -1,3 +1,4 @@
+# dev setup
 ## install page, follow it to the T
 https://github.com/SapphireServer/Sapphire/wiki/Windows-Installation#obtaining-the-source
 
