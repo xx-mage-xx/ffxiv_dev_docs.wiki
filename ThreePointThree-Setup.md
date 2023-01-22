@@ -27,8 +27,8 @@ else
 fi
 ```
 [results](https://gist.github.com/xx-mage-xx/f69d87a8983cdde5c9e4cc5a87b03ace)
-
-[download_patches.py](hhttps://gist.github.com/xx-mage-xx/f389c7185d97cb2a9a7d55b09d7009a5)
+[patches.txt](https://gist.github.com/xx-mage-xx/2748d569b883bd89272ff3ea7d290190)
+[download_patches.py](https://gist.github.com/xx-mage-xx/f389c7185d97cb2a9a7d55b09d7009a5)
 ```
 for patch in $(cat ~/patches.txt); do mkdir -p "$(dirname $patch)"  ; done
 args=""; while read -u 3 -r file1 && read -u 4 -r file2; do args="$args -f  http://patch-dl.ffxiv.com/$file1 $file2 "; done 3<~/patches.txt 4<~/patches.txt
