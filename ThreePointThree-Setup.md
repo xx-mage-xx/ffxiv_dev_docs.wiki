@@ -123,9 +123,9 @@ Mode                 LastWriteTime         Length Name
     * AppData\Local\XIVLauncher
 3. this mess
 ```
-.\XIVLauncher.PatchInstaller.exe install (Get-ChildItem -Path E:\ffxiv\patches\game\4e9a232b -File | ForEach-Object {
-"E:\ffxiv\patches\game\4e9a232b\$_"
-})-join " " E:\ffxiv\ffxiv3.3
+$o=(Get-Content .\patches.txt | ForEach-Object{$p=$_.ToString().Split('/')[0]; (Resolve-Path "$pwd\patches\$_").Path})-join " "; $o="install " + $o + " E:\ffxiv\ffxiv3.3\$p"
+
+Start-Process -FilePath C:\Users\mattG\AppData\Local\XIVLauncher\XIVLauncher.PatchInstaller.exe -ArgumentList $o
 ```
   * This forks to the background so check your process list for XIVLauncher.PatchInstaller.exe
 
