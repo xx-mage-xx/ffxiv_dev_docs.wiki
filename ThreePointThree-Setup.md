@@ -127,4 +127,6 @@ Mode                 LastWriteTime         Length Name
 "E:\ffxiv\patches\game\4e9a232b\$_"
 })-join " " E:\ffxiv\ffxiv3.3
 ```
-    * This forks to the background so check your process list for XIVLauncher.PatchInstaller.exe
+  * This forks to the background so check your process list for XIVLauncher.PatchInstaller.exe
+
+4. [file hashes](https://gist.github.com/xx-mage-xx/40c61dbd9470efeacaf4ebd71f923510)
