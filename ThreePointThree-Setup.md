@@ -10,9 +10,9 @@ The game does delta updates via patch files with sometimes moving the base downl
 ## getting the patch files 
 [from this gist](https://gist.github.com/Cryotechnic/5e550cfd361d2f751d7f86c78dbc29c8)
 
-[other useful patch links](https://gist.github.com/mpgramlich/a3f3960a53d0ce60750f44a99966db37)
+[other useful patch links](https://gist.github.com/xx-mage-xx/5d719114a50903b14b672e55336678f5)
 
-[full version plus link](https://gist.github.com/mpgramlich/3196f668eaf328d2702dea6bb8217b10)
+[full version plus link](https://gist.github.com/xx-mage-xx/7d7bab085f8c7760ab15cb60571ae3a9)
 
 or [thaliak](https://thaliak.xiv.dev/)
 
@@ -25,9 +25,9 @@ else
   echo "URL does not exist: $url"
 fi
 ```
-[results](https://gist.github.com/mpgramlich/0ca717edbf3f1753d73b008d10b8c75a)
+[results](https://gist.github.com/xx-mage-xx/f69d87a8983cdde5c9e4cc5a87b03ace)
 
-[download_patches.py](https://gist.github.com/mpgramlich/0472cd5ee204936054623bfe84f61bce)
+[download_patches.py](hhttps://gist.github.com/xx-mage-xx/f389c7185d97cb2a9a7d55b09d7009a5)
 ```
 for patch in $(cat ~/patches.txt); do mkdir -p "$(dirname $patch)"  ; done
 args=""; while read -u 3 -r file1 && read -u 4 -r file2; do args="$args -f  http://patch-dl.ffxiv.com/$file1 $file2 "; done 3<~/patches.txt 4<~/patches.txt
