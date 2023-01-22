@@ -112,7 +112,7 @@ Mode                 LastWriteTime         Length Name
 ```
 
 
-## Unpacking Patch Files
+# Installing the game
 1. install XIVQuickLauncher
 2. powershell window to the install dir
     * AppData\Local\XIVLauncher
