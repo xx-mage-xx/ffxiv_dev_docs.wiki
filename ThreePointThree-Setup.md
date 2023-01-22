@@ -1,5 +1,6 @@
 My learnings attempting to start contributing to the sapphire project. if you are reading this, then i likely was able to do _something_
-I jump between wsl and windows powershell shit through the doc because some things just had to be done in powershell
+
+I jump between wsl and windows powershell shit through the doc because some things just had to be done in powershell, but my job is linux 
 
 # step 1: getting the game
 I am going to start contributing to the current fastest moving branch in the project, `ThreePointOh` (or `ThreePointThree` if they got there). 
