@@ -26,8 +26,12 @@ else
   echo "URL does not exist: $url"
 fi
 ```
+
+### Doing the thing
 [results](https://gist.github.com/xx-mage-xx/f69d87a8983cdde5c9e4cc5a87b03ace)
+
 [patches.txt](https://gist.github.com/xx-mage-xx/2748d569b883bd89272ff3ea7d290190)
+
 [download_patches.py](https://gist.github.com/xx-mage-xx/f389c7185d97cb2a9a7d55b09d7009a5)
 ```
 for patch in $(cat ~/patches.txt); do mkdir -p "$(dirname $patch)"  ; done
