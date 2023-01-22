@@ -112,7 +112,7 @@ Mode                 LastWriteTime         Length Name
 ```
 
 
-# Installing the game
+# step 2: Installing the game
 1. install XIVQuickLauncher
 2. powershell window to the install dir
     * AppData\Local\XIVLauncher
