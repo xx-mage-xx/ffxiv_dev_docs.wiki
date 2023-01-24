@@ -13,7 +13,7 @@ The game does delta updates via patch files with sometimes moving the base downl
 
 [other useful patch links](https://gist.github.com/xx-mage-xx/5d719114a50903b14b672e55336678f5)
 
-[full version plus link](https://gist.github.com/xx-mage-xx/7d7bab085f8c7760ab15cb60571ae3a9)
+[these are all the ones you want](https://gist.github.com/xx-mage-xx/7d7bab085f8c7760ab15cb60571ae3a9)
 
 or [thaliak](https://thaliak.xiv.dev/)
 
